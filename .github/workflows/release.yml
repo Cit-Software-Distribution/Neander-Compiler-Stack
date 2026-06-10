@@ -39,6 +39,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: dist/*.tar.gz
+          token: ${{ secrets.ORG_TOKEN }}
 
       - name: Checkout do manifesto
         uses: actions/checkout@v4
